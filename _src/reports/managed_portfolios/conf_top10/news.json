@@ -24,6 +24,13 @@
     },
     {
       "symbol": "BJ",
+      "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
+      "published": "2026-12-03T17:12:00Z"
+    },
+    {
+      "symbol": "BJ",
       "title": "Target, Walmart and BJ's Capex Plans Through Warren Buffett's Lens",
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/target-walmart-bjs-capex-plans-131300607.html",
@@ -35,13 +42,6 @@
       "publisher": "TIKR",
       "link": "https://www.tikr.com/blog/btig-raises-its-costco-target-to-1275-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261202-pvv4p5q9",
       "published": "2026-12-02T09:02:29Z"
-    },
-    {
-      "symbol": "BJ",
-      "title": "Can Target Deliver on Its Raised 6% Full-Year Sales Outlook?",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/target-deliver-raised-6-full-123600915.html",
-      "published": "2026-12-01T12:36:00Z"
     },
     {
       "symbol": "CAG",
@@ -108,24 +108,24 @@
     },
     {
       "symbol": "KR",
-      "title": "Kroger Lifts Earnings Guidance as Identical Sales Seen At Low End of Full-Year Guidance Range",
+      "title": "Sector Update: Consumer Stocks Decline Thursday Afternoon",
       "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/kroger-lifts-earnings-guidance-identical-163003778.html",
-      "published": "2026-12-03T16:30:03Z"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-thursday-182803589.html",
+      "published": "2026-12-03T18:28:03Z"
     },
     {
       "symbol": "KR",
-      "title": "What Kroger (KR) Said on Its Q3 Earnings Call",
-      "publisher": "MarketBeat",
-      "link": "https://www.marketbeat.com/instant-alerts/transcript-what-kroger-kr-said-on-its-q3-earnings-call-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published": "2026-12-03T16:16:42Z"
+      "title": "Natural Food Stocks Poised to Benefit From Healthier Eating Trends",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/healthcare/articles/natural-food-stocks-poised-benefit-171300771.html",
+      "published": "2026-12-03T17:13:00Z"
     },
     {
       "symbol": "KR",
-      "title": "Kroger shares slip as sluggish grocery sales overshadow earnings beat",
-      "publisher": "Proactive",
-      "link": "https://www.proactiveinvestors.com/companies/news/1102924/kroger-shares-slip-as-sluggish-grocery-sales-overshadow-earnings-beat-1102924.html",
-      "published": "2026-12-03T15:51:00Z"
+      "title": "Kroger reports flat comps but says cost-cutting efforts are taking hold",
+      "publisher": "Grocery Dive",
+      "link": "https://www.grocerydive.com/news/kroger-earnings-third-quarter-2026-grocery-supermarkets/876291/",
+      "published": "2026-12-03T17:00:00Z"
     },
     {
       "symbol": "MMS",
