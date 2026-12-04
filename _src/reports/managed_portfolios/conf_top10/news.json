@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "items": [
     {
       "symbol": "ANGI",
@@ -24,6 +24,13 @@
     },
     {
       "symbol": "BJ",
+      "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html",
+      "published": "2026-12-04T06:51:00Z"
+    },
+    {
+      "symbol": "BJ",
       "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
@@ -35,13 +42,6 @@
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/target-walmart-bjs-capex-plans-131300607.html",
       "published": "2026-12-02T13:13:00Z"
-    },
-    {
-      "symbol": "BJ",
-      "title": "BTIG Raises Its Costco Target to $1,275. Is It Still Too Low?",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/btig-raises-its-costco-target-to-1275-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261202-pvv4p5q9",
-      "published": "2026-12-02T09:02:29Z"
     },
     {
       "symbol": "CAG",
@@ -108,24 +108,24 @@
     },
     {
       "symbol": "KR",
-      "title": "Kroger: 3 Key Takeaways for Long-Term Investors",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/earnings/takeaways/2026/12/03/kroger-3-key-takeaways-for-long-term-investors/",
-      "published": "2026-12-03T20:21:26Z"
+      "title": "Kroger raises 2026 adjusted earnings outlook, affirms sales target",
+      "publisher": "Retail Insight Network",
+      "link": "https://www.retail-insight-network.com/news/kroger-raises-2026-adjusted-earnings-outlook/",
+      "published": "2026-12-04T09:24:34Z"
     },
     {
       "symbol": "KR",
-      "title": "Kroger (KR) Q3 2026 Earnings Call Transcript",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/earnings/call-transcripts/2026/12/03/kroger-kr-q3-2026-earnings-call-transcript/",
-      "published": "2026-12-03T18:43:23Z"
+      "title": "M, KR, DG Stocks Head For Red Week: Turnaround Playbooks Put To Test As Store Closures, Rural Expansion Take Center Stage Entering 2027",
+      "publisher": "Stocktwits",
+      "link": "https://stocktwits.com/news-articles/markets/equity/m-kr-dg-stocks-turnaround-playbooks-store-closures-rural-expansion-take-center-stage-entering-2027/cN54pw6R9rm",
+      "published": "2026-12-04T08:56:25Z"
     },
     {
       "symbol": "KR",
-      "title": "Sector Update: Consumer Stocks Decline Thursday Afternoon",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-thursday-182803589.html",
-      "published": "2026-12-03T18:28:03Z"
+      "title": "The Kroger Co. Q3 2026 Earnings Call Summary",
+      "publisher": "Moby",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-the-kroger-co-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "published": "2026-12-03T22:01:39Z"
     },
     {
       "symbol": "MMS",
@@ -171,6 +171,13 @@
     },
     {
       "symbol": "WHR",
+      "title": "Whirlpool (WHR) Rises Higher Than Market: Key Facts",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-rises-higher-market-221502168.html",
+      "published": "2026-12-03T22:15:02Z"
+    },
+    {
+      "symbol": "WHR",
       "title": "Whirlpool (WHR) Down 6.4% Since Last Earnings Report: Can It Rebound?",
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-down-6-4-153005651.html",
@@ -182,13 +189,6 @@
       "publisher": "Barchart",
       "link": "https://www.barchart.com/story/news/8969842/whirlpool-shows-huge-unusual-put-options-activity-are-investors-warming-to-whr",
       "published": "2026-11-23T18:30:03Z"
-    },
-    {
-      "symbol": "WHR",
-      "title": "Whirlpool Stock Why Dividend Halt Matters Now",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-stock-why-dividend-halt-061606891.html",
-      "published": "2026-11-18T06:16:06Z"
     },
     {
       "symbol": "YELP",

@@ -36,7 +36,7 @@
       "vol": 0.2538,
       "beta": -0.139,
       "corr_bench": -0.083,
-      "div_yield": 0.0709
+      "div_yield": 0.071
     },
     "ANGI": {
       "weight": 0.0825,
@@ -54,10 +54,10 @@
     },
     "FLO": {
       "weight": 0.0608,
-      "vol": 0.3148,
+      "vol": 0.3149,
       "beta": 0.249,
       "corr_bench": 0.12,
-      "div_yield": 0.1115
+      "div_yield": 0.1117
     },
     "YELP": {
       "weight": 0.0807,
@@ -120,7 +120,7 @@
         0.287,
         -0.027,
         0.368,
-        0.126,
+        0.127,
         -0.065,
         0.008
       ],
@@ -168,18 +168,18 @@
         0.094,
         -0.059,
         1.0,
-        -0.078,
+        -0.077,
         -0.107,
         -0.004
       ],
       [
         0.148,
         0.273,
-        0.126,
+        0.127,
         0.456,
         0.454,
         0.257,
-        -0.078,
+        -0.077,
         1.0,
         0.289,
         0.316
@@ -211,7 +211,7 @@
     ]
   },
   "portfolio": {
-    "beta": 0.414,
+    "beta": 0.415,
     "vol": 0.186,
     "weighted_avg_vol": 0.3576,
     "diversification_ratio": 1.923,
@@ -224,7 +224,7 @@
     "realized_alpha": -0.1173,
     "max_drawdown": -0.3858
   },
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "benchmark": "SPY",
   "rf_basis": "USD convention (see riskstats.py docstring)",
   "evidence": {
