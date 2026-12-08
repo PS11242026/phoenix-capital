@@ -1,76 +1,76 @@
 {
-  "window": "156 weekly obs (~3.0y), total-return basis",
-  "benchmark_vol": 0.152,
+  "window": "157 weekly obs (~3.0y), total-return basis",
+  "benchmark_vol": 0.1516,
   "rf": 0.0,
   "per_name": {
     "MMS": {
-      "weight": 0.104,
-      "vol": 0.3083,
-      "beta": 0.35,
+      "weight": 0.1039,
+      "vol": 0.3073,
+      "beta": 0.348,
       "corr_bench": 0.172,
-      "div_yield": 0.0207
+      "div_yield": 0.0206
     },
     "WHR": {
-      "weight": 0.0622,
-      "vol": 0.4557,
-      "beta": 1.057,
-      "corr_bench": 0.352,
-      "div_yield": 0.0369
+      "weight": 0.0585,
+      "vol": 0.455,
+      "beta": 1.063,
+      "corr_bench": 0.354,
+      "div_yield": 0.039
     },
     "KR": {
-      "weight": 0.1114,
-      "vol": 0.2353,
-      "beta": -0.116,
+      "weight": 0.1107,
+      "vol": 0.2346,
+      "beta": -0.115,
       "corr_bench": -0.075,
-      "div_yield": 0.0211
+      "div_yield": 0.021
     },
     "CPB": {
-      "weight": 0.1084,
-      "vol": 0.2573,
-      "beta": -0.053,
-      "corr_bench": -0.031,
-      "div_yield": 0.0607
+      "weight": 0.1094,
+      "vol": 0.2567,
+      "beta": -0.056,
+      "corr_bench": -0.033,
+      "div_yield": 0.0597
     },
     "CAG": {
-      "weight": 0.1136,
-      "vol": 0.2551,
+      "weight": 0.1129,
+      "vol": 0.2542,
       "beta": -0.128,
-      "corr_bench": -0.076,
+      "corr_bench": -0.077,
       "div_yield": 0.0724
     },
     "ANGI": {
-      "weight": 0.0806,
-      "vol": 0.6921,
-      "beta": 1.638,
-      "corr_bench": 0.36,
+      "weight": 0.0827,
+      "vol": 0.6902,
+      "beta": 1.628,
+      "corr_bench": 0.358,
       "div_yield": null
     },
     "BJ": {
-      "weight": 0.1135,
-      "vol": 0.263,
+      "weight": 0.1133,
+      "vol": 0.2622,
       "beta": -0.057,
       "corr_bench": -0.033,
       "div_yield": null
     },
     "FLO": {
-      "weight": 0.0614,
-      "vol": 0.3122,
-      "beta": 0.28,
-      "corr_bench": 0.136,
-      "div_yield": 0.1166
+      "weight": 0.0593,
+      "vol": 0.3114,
+      "beta": 0.284,
+      "corr_bench": 0.138,
+      "div_yield": 0.12
     },
     "YELP": {
-      "weight": 0.0813,
-      "vol": 0.3417,
-      "beta": 0.613,
-      "corr_bench": 0.273,
+      "weight": 0.081,
+      "vol": 0.3407,
+      "beta": 0.61,
+      "corr_bench": 0.272,
       "div_yield": null
     },
     "QNST": {
-      "weight": 0.1637,
-      "vol": 0.4938,
-      "beta": 0.943,
-      "corr_bench": 0.29,
+      "weight": 0.1682,
+      "vol": 0.4925,
+      "beta": 0.936,
+      "corr_bench": 0.288,
       "div_yield": null
     }
   },
@@ -90,51 +90,51 @@
     "matrix": [
       [
         1.0,
-        0.15,
+        0.149,
         0.055,
-        0.152,
+        0.153,
         0.189,
         0.385,
         -0.027,
-        0.136,
+        0.135,
         0.328,
-        0.15
+        0.151
       ],
       [
-        0.15,
+        0.149,
         1.0,
         0.012,
-        0.186,
+        0.184,
         0.153,
-        0.199,
+        0.197,
         -0.086,
-        0.305,
+        0.307,
         0.148,
-        0.211
+        0.209
       ],
       [
         0.055,
         0.012,
         1.0,
-        0.155,
+        0.154,
         0.276,
         -0.025,
         0.37,
-        0.104,
+        0.105,
         -0.072,
         0.007
       ],
       [
-        0.152,
-        0.186,
-        0.155,
+        0.153,
+        0.184,
+        0.154,
         1.0,
         0.698,
-        0.141,
+        0.142,
         0.059,
-        0.463,
+        0.46,
         0.113,
-        0.206
+        0.207
       ],
       [
         0.189,
@@ -150,13 +150,13 @@
       ],
       [
         0.385,
-        0.199,
+        0.197,
         -0.025,
-        0.141,
+        0.142,
         0.055,
         1.0,
         -0.059,
-        0.263,
+        0.262,
         0.409,
         0.23
       ],
@@ -173,16 +173,16 @@
         -0.003
       ],
       [
-        0.136,
-        0.305,
-        0.104,
-        0.463,
+        0.135,
+        0.307,
+        0.105,
+        0.46,
         0.462,
-        0.263,
+        0.262,
         -0.085,
         1.0,
-        0.284,
-        0.307
+        0.283,
+        0.306
       ],
       [
         0.328,
@@ -192,39 +192,39 @@
         0.062,
         0.409,
         -0.109,
-        0.284,
+        0.283,
         1.0,
         0.355
       ],
       [
-        0.15,
-        0.211,
+        0.151,
+        0.209,
         0.007,
-        0.206,
+        0.207,
         0.132,
         0.23,
         -0.003,
-        0.307,
+        0.306,
         0.355,
         1.0
       ]
     ]
   },
   "portfolio": {
-    "beta": 0.416,
-    "vol": 0.1857,
-    "weighted_avg_vol": 0.3569,
-    "diversification_ratio": 1.921,
-    "effective_bets": 3.69,
+    "beta": 0.417,
+    "vol": 0.1865,
+    "weighted_avg_vol": 0.357,
+    "diversification_ratio": 1.914,
+    "effective_bets": 3.66,
     "avg_pairwise_corr": 0.167,
-    "hhi": 0.1083,
-    "effective_n_names": 9.24,
-    "tracking_error": 0.1959,
-    "div_yield": 0.0288,
-    "realized_alpha": -0.1083,
-    "max_drawdown": -0.3818
+    "hhi": 0.1093,
+    "effective_n_names": 9.15,
+    "tracking_error": 0.1965,
+    "div_yield": 0.0286,
+    "realized_alpha": -0.1016,
+    "max_drawdown": -0.3823
   },
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-08",
   "benchmark": "SPY",
   "rf_basis": "USD convention (see riskstats.py docstring)",
   "evidence": {
