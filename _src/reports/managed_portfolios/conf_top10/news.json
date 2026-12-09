@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "items": [
     {
       "symbol": "ANGI",
@@ -24,6 +24,13 @@
     },
     {
       "symbol": "BJ",
+      "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/target-gain-early-ground-rise-151100216.html",
+      "published": "2026-12-08T15:11:00Z"
+    },
+    {
+      "symbol": "BJ",
       "title": "3 Consumer Staples Stocks With Pricing Power As Inflation Stays Sticky",
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/3-consumer-staples-stocks-pricing-001424947.html",
@@ -37,11 +44,11 @@
       "published": "2026-12-07T15:25:00Z"
     },
     {
-      "symbol": "BJ",
-      "title": "Costco's Q1 Comparable Sales Improve 11% as Demand Gains Strength",
+      "symbol": "CAG",
+      "title": "United Natural Foods (UNFI) Beats Q1 Earnings Estimates",
       "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-q1-comparable-sales-improve-151800984.html",
-      "published": "2026-12-07T15:18:00Z"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/united-natural-foods-unfi-beats-121002802.html",
+      "published": "2026-12-08T12:10:02Z"
     },
     {
       "symbol": "CAG",
@@ -56,13 +63,6 @@
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-hrl-q4-earnings-114001351.html",
       "published": "2026-12-03T11:40:01Z"
-    },
-    {
-      "symbol": "CAG",
-      "title": "Conagra overhauls business structure to boost growth",
-      "publisher": "Food Dive",
-      "link": "https://www.fooddive.com/news/Conagra-restructuring-snacking-frozen-growth-general-mills-celsius/876083/",
-      "published": "2026-12-02T15:00:00Z"
     },
     {
       "symbol": "CPB",
@@ -108,6 +108,13 @@
     },
     {
       "symbol": "KR",
+      "title": "Mama's Creations Inc (MAMA) (Q3 2027) Earnings Call Highlights: Revenue Up 14% but Margin ...",
+      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mamas-creations-inc-mama-q3-232017193.html",
+      "published": "2026-12-08T23:20:17Z"
+    },
+    {
+      "symbol": "KR",
       "title": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
       "publisher": "TheStreet",
       "link": "https://www.thestreet.com/retail/price-check-milk-and-cereal-at-walmart-publix-kroger-more",
@@ -119,13 +126,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/kroger-kr-stock-looks-cheap-170952316.html",
       "published": "2026-12-05T17:09:52Z"
-    },
-    {
-      "symbol": "KR",
-      "title": "Your Grocery Cart and Your Restaurant\u2019s Kitchen: $90,000 Across These 3 Food Retailers and Distributors Pays More Than $3,000 a Year",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/05/your-grocery-cart-and-your-restaurants-kitchen-90000-across-these-3-food-retailers-and-distributors-pays-more-than-3000-a-year/",
-      "published": "2026-12-05T16:29:58Z"
     },
     {
       "symbol": "MMS",
@@ -150,6 +150,13 @@
     },
     {
       "symbol": "QNST",
+      "title": "QuinStreet (QNST) Stock Looks About Right At Today\u2019s Price",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/quinstreet-qnst-stock-looks-today-232308413.html",
+      "published": "2026-12-08T23:23:08Z"
+    },
+    {
+      "symbol": "QNST",
       "title": "QuinStreet: 3 Key Takeaways for Long-Term Investors",
       "publisher": "Motley Fool",
       "link": "https://www.fool.com/earnings/takeaways/2026/11/22/quinstreet-3-key-takeaways-for-long-term-investors/",
@@ -161,13 +168,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/quinstreet-qnst-still-undervalued-earnings-042619362.html",
       "published": "2026-11-21T04:26:19Z"
-    },
-    {
-      "symbol": "QNST",
-      "title": "QNST Q1 Earnings Call Highlights Higher Outlook and AI Strategy",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/qnst-q1-earnings-call-highlights-140000286.html",
-      "published": "2026-11-09T14:00:00Z"
     },
     {
       "symbol": "WHR",
