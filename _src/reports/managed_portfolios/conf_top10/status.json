@@ -9,20 +9,20 @@
   "capital_basis": "notional",
   "cash": 0.0,
   "value_at_inception": 1000000.0,
-  "value": 1020021.449214544,
-  "return_since_inception": 0.020021449214543973,
+  "value": 1020658.6419802313,
+  "return_since_inception": 0.020658641980231197,
   "benchmarks": {
     "SPY": {
       "entry": 757.2550048828125,
       "last": 724.3599853515625,
       "return": -0.04343981792017415,
-      "active": 0.06346126713471813
+      "active": 0.06409845990040534
     },
     "QQQ": {
       "entry": 741.8599853515625,
       "last": 649.72998046875,
       "return": -0.12418786118940317,
-      "active": 0.14420931040394713
+      "active": 0.14484650316963438
     }
   },
   "comparables": [
@@ -32,7 +32,7 @@
       "note": "reported ~10.72%/yr net run-rate compounded over the window; no daily NAV published",
       "symbol": null,
       "return": 0.05385159919792404,
-      "active": -0.03383014998338006
+      "active": -0.033192957217692845
     },
     {
       "name": "Russell 2000 (IWM)",
@@ -40,7 +40,7 @@
       "note": "small/mid-cap universe proxy",
       "symbol": "IWM",
       "return": -0.06906825910175973,
-      "active": 0.08908970831630371
+      "active": 0.08972690108199093
     },
     {
       "name": "Russell 1000 Value (IWD)",
@@ -48,7 +48,7 @@
       "note": "value-factor benchmark",
       "symbol": "IWD",
       "return": 0.07453112501314596,
-      "active": -0.054509675798601984
+      "active": -0.05387248303291477
     },
     {
       "name": "Consumer Staples (XLP)",
@@ -56,7 +56,7 @@
       "note": "sector-fair for the staples-heavy book",
       "symbol": "XLP",
       "return": 0.13636456179753687,
-      "active": -0.11634311258299289
+      "active": -0.11570591981730567
     },
     {
       "name": "Berkshire Hathaway (BRK-B)",
@@ -64,7 +64,7 @@
       "note": "flagship value manager, tradeable comparison",
       "symbol": "BRK-B",
       "return": 0.20629711724518907,
-      "active": -0.1862756680306451
+      "active": -0.18563847526495786
     }
   ],
   "holdings": [
@@ -74,7 +74,7 @@
       "entry_price": 60.64500045776367,
       "price": 64.66999816894531,
       "entry_value": 100000.0,
-      "weight": 0.10454386228304884,
+      "weight": 0.10447859600301762,
       "market_value": 106636.98191244117,
       "return": 0.06636981912441176,
       "contribution": 0.006636981912441176,
@@ -91,7 +91,7 @@
       "entry_price": 38.7400016784668,
       "price": 22.329999923706055,
       "entry_value": 100000.0,
-      "weight": 0.05650928107077138,
+      "weight": 0.05647400257156364,
       "market_value": 57640.67877188023,
       "return": -0.42359321228119773,
       "contribution": -0.04235932122811977,
@@ -108,7 +108,7 @@
       "entry_price": 62.380001068115234,
       "price": 69.51000213623047,
       "entry_value": 100000.0,
-      "weight": 0.10924274886348383,
+      "weight": 0.10917454908892987,
       "market_value": 111429.94701191125,
       "return": 0.11429947011911246,
       "contribution": 0.011429947011911246,
@@ -125,7 +125,7 @@
       "entry_price": 21.334999084472656,
       "price": 22.809999465942383,
       "entry_value": 100000.0,
-      "weight": 0.10481497673217,
+      "weight": 0.10474954119656346,
       "market_value": 106913.52446573674,
       "return": 0.06913524465736742,
       "contribution": 0.0069135244657367425,
@@ -142,7 +142,7 @@
       "entry_price": 12.626999855041504,
       "price": 14.229999542236328,
       "entry_value": 100000.0,
-      "weight": 0.11048298677067982,
+      "weight": 0.11041401272097677,
       "market_value": 112695.01627938013,
       "return": 0.12695016279380122,
       "contribution": 0.012695016279380123,
@@ -159,7 +159,7 @@
       "entry_price": 6.275000095367432,
       "price": 5.010000228881836,
       "entry_value": 100000.0,
-      "weight": 0.07827349115627037,
+      "weight": 0.07822462535505294,
       "market_value": 79840.63988430069,
       "return": -0.2015936011569931,
       "contribution": -0.02015936011569931,
@@ -174,17 +174,17 @@
       "ticker": "BJ",
       "sector": "consumer_staples",
       "entry_price": 89.13999938964844,
-      "price": 102.86000061035156,
+      "price": 102.66999816894531,
       "entry_value": 100000.0,
-      "weight": 0.11312656270376156,
-      "market_value": 115391.52043375085,
-      "return": 0.1539152043375085,
-      "contribution": 0.01539152043375085,
+      "weight": 0.1128471019582807,
+      "market_value": 115178.36983614347,
+      "return": 0.15178369836143468,
+      "contribution": 0.015178369836143468,
       "inception_discount": 2.72527462338944,
-      "current_discount": 2.19803614668553,
+      "current_discount": 2.2039544742048878,
       "current_intrinsic": 328.95,
       "conviction": 0.84,
-      "day_change": 0.004394072181921782,
+      "day_change": -0.0018471946361929836,
       "company": "BJ's Wholesale Club Holdings, Inc."
     },
     {
@@ -193,7 +193,7 @@
       "entry_price": 7.289999961853027,
       "price": 4.389999866485596,
       "entry_value": 100000.0,
-      "weight": 0.05903746168084073,
+      "weight": 0.05900060484943765,
       "market_value": 60219.477221639274,
       "return": -0.3978052277836073,
       "contribution": -0.03978052277836073,
@@ -208,17 +208,17 @@
       "ticker": "YELP",
       "sector": "internet_platforms_marketplaces",
       "entry_price": 23.520000457763672,
-      "price": 19.389999389648438,
+      "price": 19.59000015258789,
       "entry_value": 100000.0,
-      "weight": 0.08082229256493462,
-      "market_value": 82440.47199092647,
-      "return": -0.17559528009073533,
-      "contribution": -0.01755952800907353,
+      "weight": 0.0816049675458823,
+      "market_value": 83290.81535422106,
+      "return": -0.1670918464577893,
+      "contribution": -0.01670918464577893,
       "inception_discount": 2.5953911646826757,
-      "current_discount": 3.3532750209916555,
+      "current_discount": 3.3088310026811927,
       "current_intrinsic": 84.41,
       "conviction": 0.993,
-      "day_change": 0.0025852759393001357,
+      "day_change": 0.010314634823878732,
       "company": "Yelp Inc."
     },
     {
@@ -227,7 +227,7 @@
       "entry_price": 11.829999923706055,
       "price": 22.100000381469727,
       "entry_value": 100000.0,
-      "weight": 0.18314633617403886,
+      "weight": 0.18303199871029507,
       "market_value": 186813.1912425772,
       "return": 0.8681319124257718,
       "contribution": 0.08681319124257718,
@@ -240,25 +240,25 @@
     }
   ],
   "sector_weights": {
-    "consumer_staples": 0.4967047367509359,
-    "internet_platforms_marketplaces": 0.34224211989524383,
-    "industrials_assetlight_services": 0.10454386228304884,
-    "consumer_discretionary": 0.05650928107077138
+    "consumer_staples": 0.4961858098141884,
+    "internet_platforms_marketplaces": 0.3428615916112303,
+    "industrials_assetlight_services": 0.10447859600301762,
+    "consumer_discretionary": 0.05647400257156364
   },
   "metrics": {
     "excess": {
-      "SPY": 0.06346126713471813,
-      "QQQ": 0.14420931040394713
+      "SPY": 0.06409845990040534,
+      "QQQ": 0.14484650316963438
     },
     "primary_benchmark": "SPY",
     "alpha_basis": "simple_excess_return",
     "max_drawdown": -0.1503846261168077,
-    "sharpe": 0.2710886346563509,
-    "volatility": 0.2949194189895976,
-    "beta": 0.024146703357978624,
+    "sharpe": 0.27507256830218146,
+    "volatility": 0.29492718070440915,
+    "beta": 0.024346800006860167,
     "turnover": null,
-    "hhi": 0.3779679821293995,
-    "day_change": 0.004557235257699726,
+    "hhi": 0.3778595188523628,
+    "day_change": 0.0044820716376435,
     "bench_day_change": {
       "SPY": 0.0044651116811134095,
       "QQQ": 0.008646931750552866
