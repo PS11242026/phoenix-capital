@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "items": [
     {
       "symbol": "ANGI",
@@ -45,6 +45,13 @@
     },
     {
       "symbol": "CAG",
+      "title": "Campbell's (CPB) Q1 Earnings and Revenues Top Estimates",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-cpb-q1-earnings-revenues-122501985.html",
+      "published": "2026-12-09T12:25:01Z"
+    },
+    {
+      "symbol": "CAG",
       "title": "United Natural Foods (UNFI) Beats Q1 Earnings Estimates",
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/united-natural-foods-unfi-beats-121002802.html",
@@ -58,32 +65,25 @@
       "published": "2026-12-05T16:17:14Z"
     },
     {
-      "symbol": "CAG",
-      "title": "Hormel Foods (HRL) Q4 Earnings and Revenues Lag Estimates",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-hrl-q4-earnings-114001351.html",
-      "published": "2026-12-03T11:40:01Z"
+      "symbol": "CPB",
+      "title": "The Campbell's Company: 3 Key Takeaways for Long-Term Investors",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/09/the-campbell-s-company-3-key-takeaways-for-long-term-investors/",
+      "published": "2026-12-10T01:36:37Z"
     },
     {
       "symbol": "CPB",
-      "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
-      "published": "2026-12-07T21:22:38Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "Campbell's Relies on Pricing to Offset Inflation Amid Challenging Backdrop, RBC Says",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/campbell-apos-relies-pricing-offset-202112241.html",
-      "published": "2026-12-07T20:21:12Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "Fed Meeting, CPI, Broadcom Earnings: What to Watch This Week",
+      "title": "Campbell\u2019s Still Digesting Federal Ultraprocessed Food Definition, CEO Says",
       "publisher": "The Wall Street Journal",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/fed-meeting-cpi-broadcom-earnings-what-to-watch-this-week-JkfxkI8wWZp5PsqEa8uw?siteid=yhoof2&yptr=yahoo",
-      "published": "2026-12-07T08:35:43Z"
+      "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/campbell-s-still-digesting-federal-ultraprocessed-food-definition-ceo-says-Pxy88btTSbEifC9p1OmS?siteid=yhoof2&yptr=yahoo",
+      "published": "2026-12-09T23:56:05Z"
+    },
+    {
+      "symbol": "CPB",
+      "title": "Campbell Soup Company Q1 2027 Earnings Call Summary",
+      "publisher": "Moby",
+      "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-campbell-soup-company-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "published": "2026-12-09T21:44:44Z"
     },
     {
       "symbol": "FLO",
@@ -108,24 +108,24 @@
     },
     {
       "symbol": "KR",
-      "title": "Another big box U.S. retailer sending hundreds of jobs to India",
-      "publisher": "TheStreet",
-      "link": "https://www.thestreet.com/retail/dicks-sporting-goods-sending-jobs-to-india",
-      "published": "2026-12-09T02:10:49Z"
+      "title": "3 big numbers that highlight Kroger\u2019s recent performance",
+      "publisher": "Grocery Dive",
+      "link": "https://www.grocerydive.com/news/kroger-cost-savings-pharmacy-technology-grocery-supermarkets/876612/",
+      "published": "2026-12-09T16:17:00Z"
     },
     {
       "symbol": "KR",
-      "title": "Mama's Creations Inc (MAMA) (Q3 2027) Earnings Call Highlights: Revenue Up 14% but Margin ...",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mamas-creations-inc-mama-q3-232017193.html",
-      "published": "2026-12-08T23:20:17Z"
+      "title": "Berkshire Hathaway Held These Consumer Dividend Stocks. Here\u2019s What Each One Pays",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/09/berkshire-hathaway-held-these-consumer-dividend-stocks-heres-what-each-one-pays/",
+      "published": "2026-12-09T13:00:49Z"
     },
     {
       "symbol": "KR",
-      "title": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
-      "publisher": "TheStreet",
-      "link": "https://www.thestreet.com/retail/price-check-milk-and-cereal-at-walmart-publix-kroger-more",
-      "published": "2026-12-06T00:00:00Z"
+      "title": "Another Kroger shopper paid for his groceries \u2014 then he was handcuffed and accused of theft because she had the receipt",
+      "publisher": "Moneywise",
+      "link": "https://finance.yahoo.com/news/another-kroger-shopper-paid-groceries-114500730.html",
+      "published": "2026-12-09T11:45:00Z"
     },
     {
       "symbol": "MMS",
@@ -171,24 +171,24 @@
     },
     {
       "symbol": "WHR",
+      "title": "Whirlpool (WHR) Laps the Stock Market: Here's Why",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-laps-stock-market-221502142.html",
+      "published": "2026-12-09T22:15:02Z"
+    },
+    {
+      "symbol": "WHR",
+      "title": "HBB Surges 91.5% in a Year: Is the Stock Still Worth Buying?",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hbb-surges-91-5-stock-135500142.html",
+      "published": "2026-12-09T13:55:00Z"
+    },
+    {
+      "symbol": "WHR",
       "title": "Whirlpool Stock Has Collapsed 66%. These 3 Household Names Offer a Warning for Dividend Investors",
       "publisher": "24/7 Wall St.",
       "link": "https://247wallst.com/investing/2026/12/07/goldman-sachs-raised-its-dividend-25-this-year-and-still-pays-out-less-than-a-third-of-its-earnings/",
       "published": "2026-12-07T13:17:00Z"
-    },
-    {
-      "symbol": "WHR",
-      "title": "Whirlpool Stock Is Getting Kicked Out of the S&P MidCap 400",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/05/whirlpool-stock-is-getting-kicked-out-of-the-sp-midcap-400/",
-      "published": "2026-12-05T18:02:30Z"
-    },
-    {
-      "symbol": "WHR",
-      "title": "Has Whirlpool (WHR) Fallen Far Enough To Look Undervalued On Sales?",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-fallen-far-enough-071637410.html",
-      "published": "2026-12-05T07:16:37Z"
     },
     {
       "symbol": "YELP",
