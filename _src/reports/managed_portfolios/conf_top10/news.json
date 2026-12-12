@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "items": [
     {
       "symbol": "ANGI",
@@ -24,24 +24,31 @@
     },
     {
       "symbol": "BJ",
-      "title": "Costco Earnings Rise Above Views On Surging Sales",
+      "title": "Costco Turned $1,000 Into $6,943 in 10 Years, 2.1x What the S&P 500 Did",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/costco-turned-1000-into-7256-in-10-years-2-2x-what-the-sp-500-did?ref=yahoofinance&tlnk=yf-261211-h7f79cr7",
+      "published": "2026-12-11T20:37:13Z"
+    },
+    {
+      "symbol": "BJ",
+      "title": "Costco Stock Falls As Investors Digest Earnings Beat, Surging Sales",
       "publisher": "Investor's Business Daily",
       "link": "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/?src=A00220&yptr=yahoo",
-      "published": "2026-12-10T22:02:59Z"
+      "published": "2026-12-11T15:24:19Z"
     },
     {
       "symbol": "BJ",
-      "title": "Costco\u2019s November Sales Rose 11.9%. At 53x Earnings, Thursday\u2019s Report Has to Show Profits Keep Up",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/costco-stock-earnings-preview-margin-november-sales?ref=yahoofinance&tlnk=yf-261210-2grq334x",
-      "published": "2026-12-10T09:40:14Z"
+      "title": "Costco Beat Estimates as Holiday Demand Held Up. Is the Stock Still a Buy After a 28% Run This Year?",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/11/costco-beat-estimates-as-holiday-demand-held-up-is-the-stock-still-a-buy-after-a-28-run-this-year/",
+      "published": "2026-12-11T14:47:44Z"
     },
     {
-      "symbol": "BJ",
-      "title": "Oppenheimer Raises Its Costco Target to $1,200. Is It Still Too Low?",
+      "symbol": "CAG",
+      "title": "General Mills Trades 32% Below Its 5-Year Average Multiple. Is 10x Forward Earnings Cheap Enough?",
       "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/oppenheimer-raises-its-costco-target-to-1200-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261210-xq2f3823",
-      "published": "2026-12-10T05:22:05Z"
+      "link": "https://www.tikr.com/blog/general-mills-trades-28-below-its-5-year-average-multiple-is-11x-forward-earnings-cheap-enough?ref=yahoofinance&tlnk=yf-261211-cc9gx924",
+      "published": "2026-12-12T00:06:29Z"
     },
     {
       "symbol": "CAG",
@@ -58,11 +65,11 @@
       "published": "2026-12-08T12:10:02Z"
     },
     {
-      "symbol": "CAG",
-      "title": "A $25,000 Dividend Income Strategy Built Around Campbell\u2019s and Conagra Just Got More Expensive",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/05/a-25000-dividend-income-strategy-built-around-campbells-and-conagra-just-got-more-expensive/",
-      "published": "2026-12-05T16:17:14Z"
+      "symbol": "CPB",
+      "title": "Struggling Snack Sales Mask Campbell's Slow-Simmering Comeback",
+      "publisher": "MediaPost",
+      "link": "https://www.mediapost.com/publications/article/420043/struggling-snack-sales-mask-campbells-slow-simmer.html",
+      "published": "2026-12-11T17:29:59Z"
     },
     {
       "symbol": "CPB",
@@ -70,20 +77,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-cpb-beats-q1-following-111404744.html",
       "published": "2026-12-10T11:14:04Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "Campbell\u2019s Reports 41.6% Decline in Adjusted Quarterly EPS as Snacks Sales Weaken and FY2027 Guidance Is Maintained",
-      "publisher": "InvestorsHub",
-      "link": "https://investorshub.advfn.com/market-news/article/41606/campbells-reports-41-6-decline-in-adjusted-quarterly-eps-as-snacks-sales-weaken-and-fy2027-guidance-is-maintained",
-      "published": "2026-12-10T10:45:42Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "Did Dividend Cut Just Shift Campbell's (CPB) Investment Narrative?",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-dividend-cut-just-shift-101116144.html",
-      "published": "2026-12-10T10:11:16Z"
     },
     {
       "symbol": "FLO",
@@ -108,24 +101,24 @@
     },
     {
       "symbol": "KR",
-      "title": "Food prices climb at fastest annual pace since 2023, driven by fruits and vegetables",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/economy/article/food-prices-climb-at-fastest-annual-pace-since-2023-driven-by-fruits-and-vegetables-203404988.html",
-      "published": "2026-12-10T20:34:04Z"
+      "title": "Ohio senator assails Kroger over layoffs",
+      "publisher": "Grocery Dive",
+      "link": "https://www.grocerydive.com/news/kroger-bernie-moreno-letter-layoffs-grocery-supermarkets/877075/",
+      "published": "2026-12-11T22:42:00Z"
     },
     {
       "symbol": "KR",
-      "title": "Kroger Labor Applications Processing Suspended Amid Ongoing Investigation by Department of Labor",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/economy/policy/articles/kroger-labor-applications-processing-suspended-102045595.html",
-      "published": "2026-12-11T10:20:45Z"
+      "title": "Harris Teeter bolsters Southeast presence",
+      "publisher": "Grocery Dive",
+      "link": "https://www.grocerydive.com/news/harris-teeter-kroger-store-expansion-southeast-florida-georgia-carolinas/877069/",
+      "published": "2026-12-11T15:47:46Z"
     },
     {
       "symbol": "KR",
-      "title": "Mama's Creations (MAMA) Stock Fair Value Falls After Weak Q3 Prompts Analyst Cuts",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mamas-creations-mama-stock-fair-081152221.html",
-      "published": "2026-12-11T08:11:52Z"
+      "title": "\u201cCan You Buy a Grocery Store for 50 Times?\u201d Asks a Strategist. Costco Holders Have to Answer",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/can-you-buy-a-grocery-store-for-50-times-asks-a-strategist-costco-holders-have-to-answer?ref=yahoofinance&tlnk=yf-261211-w34rv5rx",
+      "published": "2026-12-11T11:54:36Z"
     },
     {
       "symbol": "MMS",
@@ -171,6 +164,13 @@
     },
     {
       "symbol": "WHR",
+      "title": "Learn Why The Bull Case For Whirlpool (WHR) Could Change Following Weak Earnings Outlook",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-whirlpool-171243302.html",
+      "published": "2026-12-11T17:12:43Z"
+    },
+    {
+      "symbol": "WHR",
       "title": "Whirlpool (WHR) Laps the Stock Market: Here's Why",
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-laps-stock-market-221502142.html",
@@ -182,13 +182,6 @@
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/hbb-surges-91-5-stock-135500142.html",
       "published": "2026-12-09T13:55:00Z"
-    },
-    {
-      "symbol": "WHR",
-      "title": "Whirlpool Stock Has Collapsed 66%. These 3 Household Names Offer a Warning for Dividend Investors",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/07/goldman-sachs-raised-its-dividend-25-this-year-and-still-pays-out-less-than-a-third-of-its-earnings/",
-      "published": "2026-12-07T13:17:00Z"
     },
     {
       "symbol": "YELP",
