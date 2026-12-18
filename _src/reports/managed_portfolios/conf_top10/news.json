@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "items": [
     {
       "symbol": "ANGI",
@@ -66,6 +66,13 @@
     },
     {
       "symbol": "CPB",
+      "title": "Soup Is Back; Snacks Are Broken. Is Campbell's Stock a Buy?",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/17/soup-is-back-snacks-are-broken-is-campbells-stock-a-buy/",
+      "published": "2026-12-17T23:05:01Z"
+    },
+    {
+      "symbol": "CPB",
       "title": "Why Citi Sees Better Days Ahead for Procter & Gamble, More Consumer Staples",
       "publisher": "Barrons.com",
       "link": "https://www.barrons.com/articles/procter-gamble-stock-consumer-staples-85cce9c4?siteid=yhoof2&yptr=yahoo",
@@ -77,13 +84,6 @@
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-meals-beverages-gains-momentum-144800764.html",
       "published": "2026-12-16T14:48:00Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "General Mills Just Hit a New 52-Week Low, Down 11% in a Month. Is the Selling Overdone Before Earnings?",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/general-mills-just-hit-a-new-52-week-low-down-11-in-a-month-is-the-selling-overdone-before-earnings?ref=yahoofinance&tlnk=yf-261216-mggvh9qm",
-      "published": "2026-12-16T09:47:46Z"
     },
     {
       "symbol": "FLO",

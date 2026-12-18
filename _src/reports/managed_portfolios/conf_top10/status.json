@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "book": "conf_top10",
   "book_id": "discount_x_conf_top10",
   "currency": "USD",
   "inception": "2026-06-04",
-  "days": 196,
+  "days": 197,
   "capital": 1000000.0,
   "capital_basis": "notional",
   "cash": 0.0,
@@ -31,8 +31,8 @@
       "kind": "run_rate",
       "note": "reported ~10.72%/yr net run-rate compounded over the window; no daily NAV published",
       "symbol": null,
-      "return": 0.056206406904396156,
-      "active": -0.094033996282144
+      "return": 0.056501127594684064,
+      "active": -0.0943287169724319
     },
     {
       "name": "Russell 2000 (IWM)",
@@ -55,8 +55,8 @@
       "kind": "index",
       "note": "sector-fair for the staples-heavy book",
       "symbol": "XLP",
-      "return": 0.08744076173355508,
-      "active": -0.1252683511113029
+      "return": 0.08744065923449051,
+      "active": -0.12526824861223834
     },
     {
       "name": "Berkshire Hathaway (BRK-B)",
@@ -253,9 +253,9 @@
     "primary_benchmark": "SPY",
     "alpha_basis": "simple_excess_return",
     "max_drawdown": -0.16075524091912508,
-    "sharpe": -0.09145857211301449,
-    "volatility": 0.29417933233009547,
-    "beta": 0.06030151168654114,
+    "sharpe": -0.09113366312254281,
+    "volatility": 0.2931343214977875,
+    "beta": 0.060300023427809005,
     "turnover": null,
     "hhi": 0.37447765072175615,
     "day_change": 0.010689883486418009,
