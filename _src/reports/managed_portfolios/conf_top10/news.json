@@ -24,6 +24,13 @@
     },
     {
       "symbol": "BJ",
+      "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
+      "publisher": "MarketBeat",
+      "link": "https://www.marketbeat.com/articles/rezolve-ai-is-buying-time-but-can-its-stock-shake-off-the-short-sellers/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "published": "2026-12-18T13:10:00Z"
+    },
+    {
+      "symbol": "BJ",
       "title": "BJ's Stock: Should You Buy The Dip?",
       "publisher": "Trefis",
       "link": "https://www.trefis.com/stock/bj/articles/635740/bj-s-stock-should-you-buy-the-dip/2026-12-17",
@@ -35,13 +42,6 @@
       "publisher": "GuruFocus.com",
       "link": "https://finance.yahoo.com/markets/stocks/articles/bjs-wholesale-stocks-fall-4-184149114.html",
       "published": "2026-12-15T18:41:49Z"
-    },
-    {
-      "symbol": "BJ",
-      "title": "Costco Is Up 16% in a Year. TD Cowen Sees Another 19%",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/costco-is-up-17-in-a-year-td-cowen-sees-another-18?ref=yahoofinance&tlnk=yf-261215-m8r2285w",
-      "published": "2026-12-15T15:23:43Z"
     },
     {
       "symbol": "CAG",
@@ -66,24 +66,24 @@
     },
     {
       "symbol": "CPB",
+      "title": "Hormel Foods Is Down 21% in 2026. Is Its Dividend Yield a Bargain Now?",
+      "publisher": "TIKR",
+      "link": "https://www.tikr.com/blog/hormel-foods-is-down-21-in-2026-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261218-gc2q6fx2",
+      "published": "2026-12-18T16:32:02Z"
+    },
+    {
+      "symbol": "CPB",
+      "title": "Campbell\u2019s freight costs pushed higher by truck driver shortage",
+      "publisher": "Supply Chain Dive",
+      "link": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
+      "published": "2026-12-18T12:35:00Z"
+    },
+    {
+      "symbol": "CPB",
       "title": "Soup Is Back; Snacks Are Broken. Is Campbell's Stock a Buy?",
       "publisher": "Motley Fool",
       "link": "https://www.fool.com/investing/2026/12/17/soup-is-back-snacks-are-broken-is-campbells-stock-a-buy/",
       "published": "2026-12-17T23:05:01Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "Why Citi Sees Better Days Ahead for Procter & Gamble, More Consumer Staples",
-      "publisher": "Barrons.com",
-      "link": "https://www.barrons.com/articles/procter-gamble-stock-consumer-staples-85cce9c4?siteid=yhoof2&yptr=yahoo",
-      "published": "2026-12-16T17:07:00Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "Campbell's Meals & Beverages Gains Momentum: Can Growth Continue?",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-meals-beverages-gains-momentum-144800764.html",
-      "published": "2026-12-16T14:48:00Z"
     },
     {
       "symbol": "FLO",
@@ -108,24 +108,31 @@
     },
     {
       "symbol": "KR",
-      "title": "Costco has a quiet plan that helps members",
-      "publisher": "TheStreet",
-      "link": "https://www.thestreet.com/retail/costco-has-a-bold-strategy-to-force-vendors-to-lower-prices",
-      "published": "2026-12-17T16:17:00Z"
-    },
-    {
-      "symbol": "KR",
-      "title": "Costco added nearly 80M trips over the past year",
+      "title": "Kroger touts store investments, job creation as it faces blowback over layoffs",
       "publisher": "Grocery Dive",
-      "link": "https://www.grocerydive.com/news/costco-adding-grocery-trips-2026/886124/",
-      "published": "2026-12-17T15:44:10Z"
+      "link": "https://www.grocerydive.com/news/kroger-store-investments-employment-growth-grocery-supermarkets/886275/",
+      "published": "2026-12-18T16:16:00Z"
     },
     {
       "symbol": "KR",
-      "title": "$100,000 in Albertsons Pays $5,410 a Year in Dividends. Kroger Pays $2,210. Why Retirees May Still Want the Smaller Check",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/16/100000-in-albertsons-pays-5410-a-year-in-dividends-kroger-pays-2210-why-retirees-may-still-want-the-smaller-check/",
-      "published": "2026-12-16T16:47:50Z"
+      "title": "The Friday Checkout: Kroger\u2019s reinvention plan has hit turbulence",
+      "publisher": "Grocery Dive",
+      "link": "https://www.grocerydive.com/news/the-friday-checkout-krogers-reinvention-plan-has-hit-turbulence/886264/",
+      "published": "2026-12-18T15:55:11Z"
+    },
+    {
+      "symbol": "KR",
+      "title": "2 Supermarket Stocks Poised for Growth Amid Industry Challenges",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2-supermarket-stocks-poised-growth-140400243.html",
+      "published": "2026-12-18T14:04:00Z"
+    },
+    {
+      "symbol": "MMS",
+      "title": "GEO Group Stock Surges 116% in a Year: Is the Buying Opportunity Intact?",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/geo-group-stock-surges-116-143300990.html",
+      "published": "2026-12-18T14:33:00Z"
     },
     {
       "symbol": "MMS",
@@ -140,13 +147,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/maximus-mms-stock-may-undervalued-180931051.html",
       "published": "2026-11-20T18:09:31Z"
-    },
-    {
-      "symbol": "MMS",
-      "title": "Maximus (MMS) After Results, Guidance And Agile Defense Deal, Still Below Fair Value",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/maximus-mms-results-guidance-agile-031636922.html",
-      "published": "2026-11-20T03:16:36Z"
     },
     {
       "symbol": "QNST",
@@ -171,6 +171,13 @@
     },
     {
       "symbol": "WHR",
+      "title": "Whirlpool (WHR) Could Be 39% Undervalued As Russell Index Changes Reset The Narrative",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-could-39-undervalued-091320807.html",
+      "published": "2026-12-18T09:13:20Z"
+    },
+    {
+      "symbol": "WHR",
       "title": "Whirlpool Stock Hasn\u2019t Been This Cheap Since 2009",
       "publisher": "24/7 Wall St.",
       "link": "https://247wallst.com/investing/2026/12/16/whirlpool-stock-hasnt-been-this-cheap-since-2009/",
@@ -182,13 +189,6 @@
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-whirlpool-whr-dipped-more-221503467.html",
       "published": "2026-12-15T22:15:03Z"
-    },
-    {
-      "symbol": "WHR",
-      "title": "Learn Why The Bull Case For Whirlpool (WHR) Could Change Following Weak Earnings Outlook",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-whirlpool-171243302.html",
-      "published": "2026-12-11T17:12:43Z"
     },
     {
       "symbol": "YELP",
