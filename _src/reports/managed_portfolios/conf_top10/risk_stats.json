@@ -224,7 +224,7 @@
     "realized_alpha": -0.1156,
     "max_drawdown": -0.3863
   },
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "benchmark": "SPY",
   "rf_basis": "USD convention (see riskstats.py docstring)",
   "evidence": {
