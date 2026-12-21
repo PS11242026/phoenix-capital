@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "items": [
     {
       "symbol": "ANGI",
@@ -24,6 +24,13 @@
     },
     {
       "symbol": "BJ",
+      "title": "Costco\u2019s Most Valuable Product Isn\u2019t Something It Sells on Its Shelves",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/21/costcos-most-valuable-product-isnt-something-it-sells-on-its-shelves/",
+      "published": "2026-12-21T12:17:01Z"
+    },
+    {
+      "symbol": "BJ",
       "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
       "publisher": "MarketBeat",
       "link": "https://www.marketbeat.com/articles/rezolve-ai-is-buying-time-but-can-its-stock-shake-off-the-short-sellers/?utm_source=yahoofinance&utm_medium=yahoofinance",
@@ -37,11 +44,11 @@
       "published": "2026-12-17T11:19:33Z"
     },
     {
-      "symbol": "BJ",
-      "title": "BJ's Wholesale Stocks Fall 4.05% After Wells Fargo Downgrades on 2027 Earnings Outlook",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bjs-wholesale-stocks-fall-4-184149114.html",
-      "published": "2026-12-15T18:41:49Z"
+      "symbol": "CAG",
+      "title": "Retirees Who Held Campbell\u2019s and Conagra for a Decade Lost Half. Here\u2019s What $100,000 Pays Them Each Month After Two Dividend Cuts",
+      "publisher": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/20/retirees-who-held-campbells-and-conagra-for-a-decade-lost-half-heres-what-100000-pays-them-each-month-after-two-dividend-cuts/",
+      "published": "2026-12-20T23:07:35Z"
     },
     {
       "symbol": "CAG",
@@ -58,32 +65,25 @@
       "published": "2026-12-16T03:18:27Z"
     },
     {
-      "symbol": "CAG",
-      "title": "Conagra (CAG) Stock May Look Reasonable On Its Sales Base",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/conagra-cag-stock-may-look-011313729.html",
-      "published": "2026-12-16T01:13:13Z"
-    },
-    {
       "symbol": "CPB",
-      "title": "General Mills Paid $660 Million in Dividends in Six Months. Its Free Cash Flow Fell Just Short",
+      "title": "Kraft Heinz Just Dropped 5% in a Week. Is Its Dividend a Buy Now?",
       "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/general-mills-paid-660-million-in-dividends-in-six-months-its-free-cash-flow-fell-just-short?ref=yahoofinancedividend&tlnk=yf-261218-9268xh76",
-      "published": "2026-12-18T20:02:31Z"
+      "link": "https://www.tikr.com/blog/kraft-heinz-just-dropped-6-in-a-week-is-its-dividend-a-buy-now?ref=yahoofinancedividend&tlnk=yf-261221-x88f5mx3",
+      "published": "2026-12-21T17:08:38Z"
     },
     {
       "symbol": "CPB",
-      "title": "Hormel Foods Is Down 21% in 2026. Is Its Dividend Yield a Bargain Now?",
-      "publisher": "TIKR",
-      "link": "https://www.tikr.com/blog/hormel-foods-is-down-21-in-2026-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261218-gc2q6fx2",
-      "published": "2026-12-18T16:32:02Z"
+      "title": "Can Campbell's Stronger Consumption Trends Support FY27 Sales?",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-stronger-consumption-trends-support-163700036.html",
+      "published": "2026-12-21T16:37:00Z"
     },
     {
-      "symbol": "CPB",
-      "title": "Campbell\u2019s freight costs pushed higher by truck driver shortage",
-      "publisher": "Supply Chain Dive",
-      "link": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
-      "published": "2026-12-18T12:35:00Z"
+      "symbol": "FLO",
+      "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
+      "publisher": "TheStreet",
+      "link": "https://www.thestreet.com/retail/major-bread-maker-recalls-36-products-sold-at-walmart-costco-aldi-target",
+      "published": "2026-12-20T19:33:00Z"
     },
     {
       "symbol": "FLO",
@@ -100,32 +100,39 @@
       "published": "2026-12-02T16:26:34Z"
     },
     {
-      "symbol": "FLO",
-      "title": "S&P downgrades Flowers Foods to \u2018BB\u2019 on earnings pressure and covenant risks",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-downgrades-flowers-foods-bb-203623086.html",
-      "published": "2026-11-23T20:36:23Z"
+      "symbol": "KR",
+      "title": "Supermarkets are losing market share: Is it prices or the experience?",
+      "publisher": "Yahoo Finance Video",
+      "link": "https://finance.yahoo.com/video/supermarkets-are-losing-market-share-is-it-prices-or-the-experience-184858420.html",
+      "published": "2026-12-21T18:48:58Z"
     },
     {
       "symbol": "KR",
-      "title": "How Store Investment At Kroger (KR) Has Changed Its Investment Story",
+      "title": "Kroger's 6,800 new jobs have one thing in common",
+      "publisher": "TheStreet",
+      "link": "https://www.thestreet.com/retail/krogers-hiring-plan-doesnt-change-its-massive-india-move",
+      "published": "2026-12-21T17:40:00Z"
+    },
+    {
+      "symbol": "KR",
+      "title": "Kroger names 2 C-suite executives as it continues to reshape its leadership ranks",
+      "publisher": "Grocery Dive",
+      "link": "https://www.grocerydive.com/news/kroger-executive-changes-chief-merchandising-officer-chief-commercial-officer-grocery-supermarkets/886456/",
+      "published": "2026-12-21T16:59:00Z"
+    },
+    {
+      "symbol": "MMS",
+      "title": "3 Dividend Stocks With Government Backed Cash Flow Investors May Want Now",
       "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/store-investment-kroger-kr-changed-001621687.html",
-      "published": "2026-12-19T00:16:21Z"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-government-backed-090837723.html",
+      "published": "2026-12-20T09:08:37Z"
     },
     {
-      "symbol": "KR",
-      "title": "Kroger Hires Former Walmart Executive to Pick Products and Set Prices",
-      "publisher": "The Wall Street Journal",
-      "link": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?siteid=yhoof2&yptr=yahoo",
-      "published": "2026-12-18T23:27:00Z"
-    },
-    {
-      "symbol": "KR",
-      "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/kroger-hire-former-walmart-executive-223640886.html",
-      "published": "2026-12-18T22:36:40Z"
+      "symbol": "MMS",
+      "title": "Is Maximus (MMS) Reasonably Priced On Earnings Or Too Stretched?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/maximus-mms-reasonably-priced-earnings-020937597.html",
+      "published": "2026-12-19T02:09:37Z"
     },
     {
       "symbol": "MMS",
@@ -133,27 +140,6 @@
       "publisher": "Zacks",
       "link": "https://finance.yahoo.com/markets/stocks/articles/geo-group-stock-surges-116-143300990.html",
       "published": "2026-12-18T14:33:00Z"
-    },
-    {
-      "symbol": "MMS",
-      "title": "Maximus Q4 Earnings & Revenues Beat Estimates, Stock Gains 7.9%",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/maximus-q4-earnings-revenues-beat-120600237.html",
-      "published": "2026-11-24T12:06:00Z"
-    },
-    {
-      "symbol": "MMS",
-      "title": "Maximus (MMS) Stock May Be Undervalued On Agile Defense Deal",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/maximus-mms-stock-may-undervalued-180931051.html",
-      "published": "2026-11-20T18:09:31Z"
-    },
-    {
-      "symbol": "QNST",
-      "title": "Digital Marketing Stock Nears Buy Point As Auto Insurance Demand Fuels Growth",
-      "publisher": "Investor's Business Daily",
-      "link": "https://www.investors.com/research/quinstreet-qnst-digital-marketing-auto-insurance-earnings-growth/?src=A00220&yptr=yahoo",
-      "published": "2026-12-15T17:08:01Z"
     },
     {
       "symbol": "QNST",
@@ -170,6 +156,27 @@
       "published": "2026-11-23T02:57:39Z"
     },
     {
+      "symbol": "QNST",
+      "title": "Is QuinStreet (QNST) Still Undervalued, Or Are Earnings Priced In?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/quinstreet-qnst-still-undervalued-earnings-042619362.html",
+      "published": "2026-11-21T04:26:19Z"
+    },
+    {
+      "symbol": "WHR",
+      "title": "3 Fallen Consumer Brands With Real Turnaround Plans for 2027",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/20/fallen-consumer-brands-with-real-turnaround-plans-2027/",
+      "published": "2026-12-20T12:50:02Z"
+    },
+    {
+      "symbol": "WHR",
+      "title": "Whirlpool (WHR) Stock May Be Undervalued After Fresh Housing Stress News",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-stock-may-undervalued-111007742.html",
+      "published": "2026-12-19T11:10:07Z"
+    },
+    {
       "symbol": "WHR",
       "title": "Whirlpool (WHR) Could Be 39% Undervalued As Russell Index Changes Reset The Narrative",
       "publisher": "Simply Wall St.",
@@ -177,18 +184,11 @@
       "published": "2026-12-18T09:13:20Z"
     },
     {
-      "symbol": "WHR",
-      "title": "Whirlpool Stock Hasn\u2019t Been This Cheap Since 2009",
-      "publisher": "24/7 Wall St.",
-      "link": "https://247wallst.com/investing/2026/12/16/whirlpool-stock-hasnt-been-this-cheap-since-2009/",
-      "published": "2026-12-16T14:57:50Z"
-    },
-    {
-      "symbol": "WHR",
-      "title": "Why Whirlpool (WHR) Dipped More Than Broader Market Today",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-whirlpool-whr-dipped-more-221503467.html",
-      "published": "2026-12-15T22:15:03Z"
+      "symbol": "YELP",
+      "title": "Software buyout targets for 2027: 12 US names that fit the take-private profile",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/software-buyout-targets-2027-12-212629671.html",
+      "published": "2026-12-21T21:26:29Z"
     },
     {
       "symbol": "YELP",
@@ -203,13 +203,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/yelp-yelp-stock-could-undervalued-180825957.html",
       "published": "2026-12-05T18:08:25Z"
-    },
-    {
-      "symbol": "YELP",
-      "title": "Yelp (YELP) Recently Broke Out Above the 20-Day Moving Average",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/yelp-yelp-recently-broke-above-133502297.html",
-      "published": "2026-11-30T13:35:02Z"
     }
   ]
 }
