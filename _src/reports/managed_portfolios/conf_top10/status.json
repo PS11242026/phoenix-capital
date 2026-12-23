@@ -47,16 +47,16 @@
       "kind": "index",
       "note": "value-factor benchmark",
       "symbol": "IWD",
-      "return": 0.06607852974568185,
-      "active": -0.09314201184703494
+      "return": 0.06607846144600904,
+      "active": -0.09314194354736213
     },
     {
       "name": "Consumer Staples (XLP)",
       "kind": "index",
       "note": "sector-fair for the staples-heavy book",
       "symbol": "XLP",
-      "return": 0.10278771387468422,
-      "active": -0.1298511959760373
+      "return": 0.10278781886979704,
+      "active": -0.12985130097115014
     },
     {
       "name": "Berkshire Hathaway (BRK-B)",
