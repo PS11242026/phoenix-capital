@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "items": [
     {
       "symbol": "ANGI",
@@ -66,6 +66,13 @@
     },
     {
       "symbol": "CPB",
+      "title": "Americans Are Changing How They Snack. Here Are the Food Stocks That Could Be Best Positioned.",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/23/americans-are-changing-how-they-snack-here-are-the-food-stocks-that-could-be-best-positioned/",
+      "published": "2026-12-24T00:20:03Z"
+    },
+    {
+      "symbol": "CPB",
       "title": "Campbell's Just Reaffirmed Its Outlook. Is Its Reset Dividend Safe?",
       "publisher": "Motley Fool",
       "link": "https://www.fool.com/investing/2026/12/23/campbells-just-reaffirmed-its-outlook-is-its-reset-dividend-safe/",
@@ -77,13 +84,6 @@
       "publisher": "TIKR",
       "link": "https://www.tikr.com/blog/kraft-heinz-just-dropped-6-in-a-week-is-its-dividend-a-buy-now?ref=yahoofinancedividend&tlnk=yf-261221-x88f5mx3",
       "published": "2026-12-21T17:08:38Z"
-    },
-    {
-      "symbol": "CPB",
-      "title": "Can Campbell's Stronger Consumption Trends Support FY27 Sales?",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-stronger-consumption-trends-support-163700036.html",
-      "published": "2026-12-21T16:37:00Z"
     },
     {
       "symbol": "FLO",
@@ -105,27 +105,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/board-refresh-push-could-change-011014383.html",
       "published": "2026-12-23T01:10:14Z"
-    },
-    {
-      "symbol": "KR",
-      "title": "Costco Or Coca-Cola Stock? 47x Vs 27x Profit",
-      "publisher": "Trefis",
-      "link": "https://www.trefis.com/stock/cost/articles/637232/costco-or-coca-cola-stock-47x-vs-27x-profit/2026-12-21",
-      "published": "2026-12-22T15:10:24Z"
-    },
-    {
-      "symbol": "KR",
-      "title": "Kroger names new senior leaders in executive overhaul",
-      "publisher": "Retail Insight Network",
-      "link": "https://www.retail-insight-network.com/news/kroger-new-senior-leaders-executive-overhaul/",
-      "published": "2026-12-22T09:07:35Z"
-    },
-    {
-      "symbol": "KR",
-      "title": "Supermarkets are losing market share: Is it prices or the experience?",
-      "publisher": "Yahoo Finance Video",
-      "link": "https://finance.yahoo.com/video/supermarkets-are-losing-market-share-is-it-prices-or-the-experience-184858420.html",
-      "published": "2026-12-21T18:48:58Z"
     },
     {
       "symbol": "MMS",
