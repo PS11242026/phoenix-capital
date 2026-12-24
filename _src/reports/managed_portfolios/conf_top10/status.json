@@ -9,20 +9,20 @@
   "capital_basis": "notional",
   "cash": 0.0,
   "value_at_inception": 1000000.0,
-  "value": 987565.4305357072,
-  "return_since_inception": -0.012434569464292913,
+  "value": 988685.2156833512,
+  "return_since_inception": -0.011314784316648896,
   "benchmarks": {
     "SPY": {
       "entry": 757.2550048828125,
       "last": 740.22998046875,
       "return": -0.022482551193830913,
-      "active": 0.010047981729538
+      "active": 0.011167766877182017
     },
     "QQQ": {
       "entry": 741.8599853515625,
       "last": 680.8400268554688,
       "return": -0.08225266182428859,
-      "active": 0.06981809235999567
+      "active": 0.07093787750763969
     }
   },
   "comparables": [
@@ -32,7 +32,7 @@
       "note": "reported ~10.72%/yr net run-rate compounded over the window; no daily NAV published",
       "symbol": null,
       "return": 0.058271179537454865,
-      "active": -0.07070574900174778
+      "active": -0.06958596385410376
     },
     {
       "name": "Russell 2000 (IWM)",
@@ -40,7 +40,7 @@
       "note": "small/mid-cap universe proxy",
       "symbol": "IWM",
       "return": -0.07365503562541575,
-      "active": 0.06122046616112284
+      "active": 0.06234025130876686
     },
     {
       "name": "Russell 1000 Value (IWD)",
@@ -48,15 +48,15 @@
       "note": "value-factor benchmark",
       "symbol": "IWD",
       "return": 0.07535743531965666,
-      "active": -0.08779200478394958
+      "active": -0.08667221963630556
     },
     {
       "name": "Consumer Staples (XLP)",
       "kind": "index",
       "note": "sector-fair for the staples-heavy book",
       "symbol": "XLP",
-      "return": 0.11077450563060176,
-      "active": -0.12320907509489468
+      "return": 0.11077439987508608,
+      "active": -0.12208918419173498
     },
     {
       "name": "Berkshire Hathaway (BRK-B)",
@@ -64,7 +64,7 @@
       "note": "flagship value manager, tradeable comparison",
       "symbol": "BRK-B",
       "return": 0.2281721180421925,
-      "active": -0.24060668750648542
+      "active": -0.2394869023588414
     }
   ],
   "holdings": [
@@ -72,17 +72,17 @@
       "ticker": "MMS",
       "sector": "industrials_assetlight_services",
       "entry_price": 60.64500045776367,
-      "price": null,
+      "price": 60.56999969482422,
       "entry_value": 100000.0,
-      "weight": null,
-      "market_value": null,
-      "return": null,
-      "contribution": null,
+      "weight": 0.10101934024793023,
+      "market_value": 99876.32820121472,
+      "return": -0.0012367179878527423,
+      "contribution": -0.00012367179878527423,
       "inception_discount": 4.755931966313579,
-      "current_discount": 4.8626,
+      "current_discount": 4.89648343733637,
       "current_intrinsic": 357.15,
       "conviction": 0.505,
-      "day_change": null,
+      "day_change": -0.000495029373799194,
       "company": "Maximus, Inc."
     },
     {
@@ -91,10 +91,10 @@
       "entry_price": 38.7400016784668,
       "price": 21.149999618530273,
       "entry_value": 100000.0,
-      "weight": 0.061424600432952545,
+      "weight": 0.05521952782222295,
       "market_value": 54594.7307748473,
       "return": -0.454052692251527,
-      "contribution": -0.05045029913905855,
+      "contribution": -0.0454052692251527,
       "inception_discount": 4.218364331422412,
       "current_discount": 9.22553209932534,
       "current_intrinsic": 216.27,
@@ -108,10 +108,10 @@
       "entry_price": 62.380001068115234,
       "price": 69.16999816894531,
       "entry_value": 100000.0,
-      "weight": 0.12475673424715394,
+      "weight": 0.11215389126202009,
       "market_value": 110884.89417211745,
       "return": 0.10884894172117443,
-      "contribution": 0.01209432685790827,
+      "contribution": 0.010884894172117443,
       "inception_discount": 4.124266794909185,
       "current_discount": 3.5680209391975737,
       "current_intrinsic": 315.97,
@@ -125,10 +125,10 @@
       "entry_price": 21.334999084472656,
       "price": 20.610000610351562,
       "entry_value": 100000.0,
-      "weight": 0.10868684635009011,
+      "weight": 0.09770737283817585,
       "market_value": 96601.83498836549,
       "return": -0.03398165011634513,
-      "contribution": -0.0037757389018161255,
+      "contribution": -0.003398165011634513,
       "inception_discount": 3.2943927812345697,
       "current_discount": 3.5477921991386667,
       "current_intrinsic": 93.73,
@@ -142,10 +142,10 @@
       "entry_price": 12.626999855041504,
       "price": 13.529999732971191,
       "entry_value": 100000.0,
-      "weight": 0.12055610940222168,
+      "weight": 0.10837761076755195,
       "market_value": 107151.34147696337,
       "return": 0.07151341476963369,
-      "contribution": 0.007945934974403743,
+      "contribution": 0.007151341476963368,
       "inception_discount": 2.91445864061098,
       "current_discount": 2.721360014317098,
       "current_intrinsic": 50.35,
@@ -159,10 +159,10 @@
       "entry_price": 6.275000095367432,
       "price": 5.329999923706055,
       "entry_value": 100000.0,
-      "weight": 0.09556636722848998,
+      "weight": 0.08591231586117651,
       "market_value": 84940.23653706348,
       "return": -0.15059763462936526,
-      "contribution": -0.016733070514373918,
+      "contribution": -0.015059763462936526,
       "inception_discount": 2.8878761047646657,
       "current_discount": 3.5609756750421813,
       "current_intrinsic": 24.31,
@@ -176,10 +176,10 @@
       "entry_price": 89.13999938964844,
       "price": 96.55999755859375,
       "entry_value": 100000.0,
-      "weight": 0.12187544957254888,
+      "weight": 0.1095636720643101,
       "market_value": 108323.98274596238,
       "return": 0.08323982745962377,
-      "contribution": 0.009248869717735975,
+      "contribution": 0.008323982745962378,
       "inception_discount": 2.72527462338944,
       "current_discount": 2.406690226979234,
       "current_intrinsic": 328.95,
@@ -193,10 +193,10 @@
       "entry_price": 7.289999961853027,
       "price": 5.199999809265137,
       "entry_value": 100000.0,
-      "weight": 0.08025413405579711,
+      "weight": 0.07214691438131153,
       "market_value": 71330.58760597526,
       "return": -0.2866941239402474,
-      "contribution": -0.03185490266002749,
+      "contribution": -0.02866941239402474,
       "inception_discount": 2.6244166951128425,
       "current_discount": 4.257692500543319,
       "current_intrinsic": 27.34,
@@ -210,10 +210,10 @@
       "entry_price": 23.520000457763672,
       "price": 18.239999771118164,
       "entry_value": 100000.0,
-      "weight": 0.08725274805179023,
+      "weight": 0.07843853300877951,
       "market_value": 77551.01792567082,
       "return": -0.22448982074329182,
-      "contribution": -0.024943313415921313,
+      "contribution": -0.02244898207432918,
       "inception_discount": 2.5953911646826757,
       "current_discount": 3.627741286140675,
       "current_intrinsic": 84.41,
@@ -227,10 +227,10 @@
       "entry_price": 11.829999923706055,
       "price": 20.989999771118164,
       "entry_value": 100000.0,
-      "weight": 0.19962701065895555,
+      "weight": 0.1794608217465213,
       "market_value": 177430.26125517086,
       "return": 0.7743026125517085,
-      "contribution": 0.0860336236168565,
+      "contribution": 0.07743026125517086,
       "inception_discount": 2.485763260371288,
       "current_discount": 0.755597922907312,
       "current_intrinsic": 36.85,
@@ -240,24 +240,25 @@
     }
   ],
   "sector_weights": {
-    "consumer_staples": 0.5561292736278117,
-    "internet_platforms_marketplaces": 0.38244612593923577,
-    "consumer_discretionary": 0.061424600432952545
+    "consumer_staples": 0.4999494613133696,
+    "internet_platforms_marketplaces": 0.3438116706164773,
+    "industrials_assetlight_services": 0.10101934024793023,
+    "consumer_discretionary": 0.05521952782222295
   },
   "metrics": {
     "excess": {
-      "SPY": 0.010047981729538,
-      "QQQ": 0.06981809235999567
+      "SPY": 0.011167766877182017,
+      "QQQ": 0.07093787750763969
     },
     "primary_benchmark": "SPY",
     "alpha_basis": "simple_excess_return",
     "max_drawdown": -0.16075524091912508,
-    "sharpe": 0.06772148437432812,
-    "volatility": 0.2896528502944415,
-    "beta": 0.06859361973828004,
+    "sharpe": 0.0745524328920919,
+    "volatility": 0.2897593377073285,
+    "beta": 0.06912465262990172,
     "turnover": null,
-    "hhi": 0.45931778977007515,
-    "day_change": 0.018260964731094655,
+    "hhi": 0.3814100320766579,
+    "day_change": 0.01636624658092421,
     "bench_day_change": {
       "SPY": 0.007883527596667994,
       "QQQ": 0.005286030532177133
