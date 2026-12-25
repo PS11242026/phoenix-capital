@@ -66,13 +66,6 @@
     },
     {
       "symbol": "CPB",
-      "title": "Campbell's Cut Its Dividend by 36% to Pay Down Debt. Is the Stock Worth Buying With the Smaller Payout?",
-      "publisher": "Motley Fool",
-      "link": "https://www.fool.com/investing/2026/12/25/campbell-s-cut-its-dividend-by-36-to-pay-down-debt-is-the-stock-worth-buying-with-the-smaller-payout/",
-      "published": "2026-12-25T21:36:02Z"
-    },
-    {
-      "symbol": "CPB",
       "title": "General Mills Has Fallen 35% in a Year. What Will It Take to Get GIS Stock Back to $47?",
       "publisher": "TIKR",
       "link": "https://www.tikr.com/blog/general-mills-has-fallen-35-in-a-year-what-will-it-take-to-get-gis-stock-back-to-47?ref=yahoofinance&tlnk=yf-261224-52rc2xjw",
@@ -84,6 +77,13 @@
       "publisher": "Motley Fool",
       "link": "https://www.fool.com/investing/2026/12/23/americans-are-changing-how-they-snack-here-are-the-food-stocks-that-could-be-best-positioned/",
       "published": "2026-12-24T00:20:03Z"
+    },
+    {
+      "symbol": "CPB",
+      "title": "Campbell's Just Reaffirmed Its Outlook. Is Its Reset Dividend Safe?",
+      "publisher": "Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/23/campbells-just-reaffirmed-its-outlook-is-its-reset-dividend-safe/",
+      "published": "2026-12-23T14:07:02Z"
     },
     {
       "symbol": "FLO",
@@ -192,13 +192,6 @@
     },
     {
       "symbol": "YELP",
-      "title": "Chinese restaurants brace for Christmas Day crowds and long lines",
-      "publisher": "TheStreet",
-      "link": "https://www.thestreet.com/restaurants/christmas-chinese-food-restaurants-open",
-      "published": "2026-12-25T17:30:00Z"
-    },
-    {
-      "symbol": "YELP",
       "title": "Software buyout targets for 2027: 12 US names that fit the take-private profile",
       "publisher": "Investing.com",
       "link": "https://finance.yahoo.com/markets/stocks/articles/software-buyout-targets-2027-12-212629671.html",
@@ -210,6 +203,13 @@
       "publisher": "TheStreet",
       "link": "https://www.thestreet.com/restaurants/gen-korean-bbq-sells-47-restaurants-shifts-to-become-a-packaged-goods-company",
       "published": "2026-12-15T02:37:00Z"
+    },
+    {
+      "symbol": "YELP",
+      "title": "Yelp (YELP) Stock Could Be Undervalued As Earnings Stay In Focus",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/yelp-yelp-stock-could-undervalued-180825957.html",
+      "published": "2026-12-05T18:08:25Z"
     }
   ]
 }
