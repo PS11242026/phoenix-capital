@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "book": "conf_top10",
   "book_id": "discount_x_conf_top10",
   "currency": "USD",
   "inception": "2026-06-04",
-  "days": 208,
+  "days": 209,
   "capital": 1000000.0,
   "capital_basis": "notional",
   "cash": 0.0,
@@ -31,8 +31,8 @@
       "kind": "run_rate",
       "note": "reported ~10.72%/yr net run-rate compounded over the window; no daily NAV published",
       "symbol": null,
-      "return": 0.05974848794638543,
-      "active": -0.08087441226507364
+      "return": 0.060044197008418676,
+      "active": -0.08117012132710688
     },
     {
       "name": "Russell 2000 (IWM)",
@@ -47,16 +47,16 @@
       "kind": "index",
       "note": "value-factor benchmark",
       "symbol": "IWD",
-      "return": 0.07439176446062157,
-      "active": -0.09551768877930977
+      "return": 0.07439183329289678,
+      "active": -0.09551775761158499
     },
     {
       "name": "Consumer Staples (XLP)",
       "kind": "index",
       "note": "sector-fair for the staples-heavy book",
       "symbol": "XLP",
-      "return": 0.11364467060558225,
-      "active": -0.13477059492427046
+      "return": 0.11364456457680161,
+      "active": -0.13477048889548982
     },
     {
       "name": "Berkshire Hathaway (BRK-B)",
@@ -253,9 +253,9 @@
     "primary_benchmark": "SPY",
     "alpha_basis": "simple_excess_return",
     "max_drawdown": -0.16075524091912508,
-    "sharpe": 0.017451816771727423,
-    "volatility": 0.2894107978489365,
-    "beta": 0.07673595722986684,
+    "sharpe": 0.017393546700010174,
+    "volatility": 0.2884444831318209,
+    "beta": 0.07673227824375425,
     "turnover": null,
     "hhi": 0.38277907457782534,
     "day_change": -0.007498476861039063,
