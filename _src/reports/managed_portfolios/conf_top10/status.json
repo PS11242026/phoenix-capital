@@ -47,8 +47,8 @@
       "kind": "index",
       "note": "value-factor benchmark",
       "symbol": "IWD",
-      "return": 0.05843696106250573,
-      "active": -0.08726114379120344
+      "return": 0.05843689325239976,
+      "active": -0.08726107598109746
     },
     {
       "name": "Consumer Staples (XLP)",
