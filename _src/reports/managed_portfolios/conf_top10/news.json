@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "items": [
     {
       "symbol": "ANGI",
@@ -108,6 +108,13 @@
     },
     {
       "symbol": "KR",
+      "title": "Kroger (KR) Just Drew Fresh Attention, So What Is The Market Weighing?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kroger-kr-just-drew-fresh-231311228.html",
+      "published": "2027-01-01T23:13:11Z"
+    },
+    {
+      "symbol": "KR",
       "title": "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
       "publisher": "Trefis",
       "link": "https://www.trefis.com/stock/spy/articles/638630/20-of-home-alone-era-groceries-costs-48-now/2026-12-31",
@@ -119,13 +126,6 @@
       "publisher": "24/7 Wall St.",
       "link": "https://247wallst.com/investing/2026/12/31/kroger-raised-its-earnings-outlook-while-albertsons-withdrew-its-own-heres-what-that-means-for-dividends/",
       "published": "2026-12-31T17:17:52Z"
-    },
-    {
-      "symbol": "KR",
-      "title": "What Could Still Send Walmart Stock Higher?",
-      "publisher": "Trefis",
-      "link": "https://www.trefis.com/stock/wmt/articles/640718/what-could-still-send-walmart-stock-higher/2026-12-31",
-      "published": "2026-12-31T13:00:31Z"
     },
     {
       "symbol": "MMS",
@@ -192,13 +192,6 @@
     },
     {
       "symbol": "YELP",
-      "title": "Chinese restaurants brace for Christmas Day crowds and long lines",
-      "publisher": "TheStreet",
-      "link": "https://www.thestreet.com/restaurants/christmas-chinese-food-restaurants-open",
-      "published": "2026-12-25T17:30:00Z"
-    },
-    {
-      "symbol": "YELP",
       "title": "Software buyout targets for 2027: 12 US names that fit the take-private profile",
       "publisher": "Investing.com",
       "link": "https://finance.yahoo.com/markets/stocks/articles/software-buyout-targets-2027-12-212629671.html",
@@ -210,6 +203,13 @@
       "publisher": "TheStreet",
       "link": "https://www.thestreet.com/restaurants/gen-korean-bbq-sells-47-restaurants-shifts-to-become-a-packaged-goods-company",
       "published": "2026-12-15T02:37:00Z"
+    },
+    {
+      "symbol": "YELP",
+      "title": "Yelp (YELP) Stock Could Be Undervalued As Earnings Stay In Focus",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/yelp-yelp-stock-could-undervalued-180825957.html",
+      "published": "2026-12-05T18:08:25Z"
     }
   ]
 }
